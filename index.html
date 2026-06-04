@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaxmat O'yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>&#9818; Shaxmat O'yini &#9812;</h1>
+        <div class="game-info">
+            <div class="turn-indicator">
+                <span id="current-turn">Oq yuradi</span>
+            </div>
+            <div id="game-status"></div>
+        </div>
+        <div class="board-container">
+            <div class="row-labels">
+                <span>8</span><span>7</span><span>6</span><span>5</span>
+                <span>4</span><span>3</span><span>2</span><span>1</span>
+            </div>
+            <div id="board" class="board"></div>
+            <div class="col-labels">
+                <span>a</span><span>b</span><span>c</span><span>d</span>
+                <span>e</span><span>f</span><span>g</span><span>h</span>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="new-game-btn" onclick="newGame()">Yangi O'yin</button>
+            <button id="undo-btn" onclick="undoMove()">Orqaga</button>
+        </div>
+        <div class="captured">
+            <div class="captured-white">
+                <h3>Olingan oq donalar:</h3>
+                <div id="captured-white"></div>
+            </div>
+            <div class="captured-black">
+                <h3>Olingan qora donalar:</h3>
+                <div id="captured-black"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
